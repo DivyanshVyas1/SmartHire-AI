@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+data/resumes/
+data/faiss_index/
+reports/
+fix_quotes.py
+.venv/
